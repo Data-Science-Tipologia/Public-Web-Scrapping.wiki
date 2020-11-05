@@ -8,7 +8,7 @@ El contenido de esta práctica corresponde a la asignatura de "Tipología y Cicl
 
 Reynel López Lantigua [/rllantigua](https://github.com/rllantigua)
 
-Jaime Gimeno Ferrer   [/JaimeGimeno](https://github.com/JaimeGimeno)
+Jaime Gimeno Ferrer   [/jaimegf98](https://github.com/JaimeGimeno)
    
 ## Estructura del repositorio 
 
